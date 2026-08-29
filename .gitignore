@@ -1,4 +1,5 @@
 sample-notebook/
+data/
 
 # Python
 __pycache__/
